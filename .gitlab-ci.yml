@@ -15,8 +15,8 @@ variables:
   FRONTEND_IMAGE: $CI_REGISTRY_IMAGE/frontend
   BACKEND_IMAGE: $CI_REGISTRY_IMAGE/backend
   
-  # Deploy directory on server
-  DEPLOY_DIR: "/home/ubuntu/fugue-app"
+  # Deploy directory on server (relative to SSH user's home)
+  DEPLOY_DIR: "fugue-app"
   
   # Backend configuration
   BACKEND_PORT: "8080"
