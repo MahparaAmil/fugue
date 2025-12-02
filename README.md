@@ -5,30 +5,10 @@
  
 [![CI/CD Pipeline](https://img.shields.io/badge/CI%2FCD-GitLab-FC6D26?logo=gitlab)](https://gitlab.com/umarmahmoodshk-group/fugue-app/-/pipelines)
 [![Deployed on AWS](https://img.shields.io/badge/Deployed-AWS_EC2-FF9900?logo=amazon-aws)](https://aws.amazon.com/)
-[![Docker](https://img.shields.io/badge/Docker-20.10+-2496ED?logo=docker)](https://hub.doc## 🙏 Acknowledgments
-
-- Built as part of the Trinity Bootstrap project
-- Real-time functionality powered by WebSocket (`ws` library)
-- Deployed on AWS EC2 with GitLab CI/CD automation
-- Session-based authentication with PostgreSQL store
-- Containerized with Docker and Docker Compose
-
----
-
-**⭐ Star this repo if you found it helpful!**
-
-> **"We met in the fog. We spoke. We vanished."**  
-> — Fugue v1.0Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js)](https://nodejs.org/)
-[![React + Vite](https://img.shields.io/badge/React%20+%20Vite-61DAFB?logo=react)](https://vitejs.dev/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?logo=postgresql)](https://www.postgresql.org/)e — Ephemeral Anonymous Chat
-
-> **“A conversation that leaves no trace.”**  
-> Inspired by the *fugue state* — a temporary amnesic condition — **Fugue** is a secure, in-memory, peer-to-peer chat where **nothing persists**.
- 
-[![Deployed with CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?logo=github)](https://github.com/umarmahmoodshk/fugue-app/actions)
-[![Docker](https://img.shields.io/badge/Docker-18%2Balpine-2496ED?logo=docker)](https://hub.docker.com/)
+[![Docker](https://img.shields.io/badge/Docker-20.10+-2496ED?logo=docker)](https://hub.docker.com/)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js)](https://nodejs.org/)
 [![React + Vite](https://img.shields.io/badge/React%20+%20Vite-61DAFB?logo=react)](https://vitejs.dev/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?logo=postgresql)](https://www.postgresql.org/)
 
 ---
 ## ✨ Features
