@@ -133,8 +133,8 @@ deploy_aws_staging:
   script:
     - echo "Deploying Fugue app to AWS EC2 ($STAGING_HOST)..."
     
-    # Create deployment directory on EC2 if it doesn't exist
-    - ssh -o StrictHostKeyChecking=no "$STAGING_USER@$STAGING_HOST" "mkdir -p $DEPLOY_DIR"
+    # Create deployment directory on EC2 if it doesn't exist (in user's home)
+    - ssh -o StrictHostKeyChecking=no "$STAGING_USER@$STAGING_HOST" "mkdir -p ~/$DEPLOY_DIR"
     
     # Create .env file locally with secrets from GitLab CI/CD Variables
     - |
@@ -149,17 +149,17 @@ deploy_aws_staging:
       EOF
     
     # Copy files to EC2
-    - rsync -avz docker-compose.prod.yml "$STAGING_USER@$STAGING_HOST:$DEPLOY_DIR/docker-compose.prod.yml"
+    - rsync -avz docker-compose.prod.yml "$STAGING_USER@$STAGING_HOST:~/$DEPLOY_DIR/docker-compose.prod.yml"
     
     # Only upload .env if it doesn't exist or credentials changed
     - |
-      ssh -o StrictHostKeyChecking=no "$STAGING_USER@$STAGING_HOST" "test -f $DEPLOY_DIR/.env" || \
-      rsync -avz .env "$STAGING_USER@$STAGING_HOST:$DEPLOY_DIR/.env"
+      ssh -o StrictHostKeyChecking=no "$STAGING_USER@$STAGING_HOST" "test -f ~/$DEPLOY_DIR/.env" || \
+      rsync -avz .env "$STAGING_USER@$STAGING_HOST:~/$DEPLOY_DIR/.env"
     
     # Deploy to AWS EC2 instance
     - |
       ssh -o StrictHostKeyChecking=no "$STAGING_USER@$STAGING_HOST" \
-        "cd $DEPLOY_DIR && \
+        "cd ~/$DEPLOY_DIR && \
          echo 'Logging into GitLab Container Registry...' && \
          echo '$CI_REGISTRY_PASSWORD' | docker login -u '$CI_REGISTRY_USER' --password-stdin $CI_REGISTRY && \
          export FRONTEND_IMAGE='$FRONTEND_IMAGE:$IMAGE_TAG' && \
