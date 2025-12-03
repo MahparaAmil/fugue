@@ -1,5 +1,4 @@
-# GitLab CI/CD Pipeline for Fugue Chat App
-# Simplified pipeline: Build → Test → Deploy
+
 
 stages:
   - build
